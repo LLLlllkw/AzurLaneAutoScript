@@ -138,6 +138,10 @@
       "name": "Research",
       "help": ""
     },
+    "TechBoxDisassemble": {
+      "name": "Tech Box Disassemble",
+      "help": "Use white/blue/purple tech boxes in storage and auto-disassemble opened equipment"
+    },
     "Dorm": {
       "name": "Dorm",
       "help": ""
@@ -3005,6 +3009,32 @@
     "AutoRestart": {
       "name": "Automatic Login",
       "help": "Log back into the game when the game has been ended."
+    }
+  },
+  "TechBoxDisassemble": {
+    "_info": {
+      "name": "Tech Box Disassemble",
+      "help": "Automatically use tech boxes in storage and disassemble equipment into coins."
+    },
+    "UseT1": {
+      "name": "Use T1 (white) boxes",
+      "help": ""
+    },
+    "UseT2": {
+      "name": "Use T2 (blue) boxes",
+      "help": ""
+    },
+    "UseT3": {
+      "name": "Use T3 (purple) boxes",
+      "help": ""
+    },
+    "BatchSize": {
+      "name": "Boxes per batch",
+      "help": "Game limit is 100",
+      "10": "10",
+      "20": "20",
+      "50": "50",
+      "100": "100"
     }
   },
   "Storage": {

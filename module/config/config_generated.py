@@ -516,5 +516,11 @@ class GeneratedConfig:
     # Group `GameManager`
     GameManager_AutoRestart = True
 
+    # Group `TechBoxDisassemble`
+    TechBoxDisassemble_UseT1 = True
+    TechBoxDisassemble_UseT2 = True
+    TechBoxDisassemble_UseT3 = True
+    TechBoxDisassemble_BatchSize = 100  # 10, 20, 50, 100
+
     # Group `Storage`
     Storage_Storage = {}

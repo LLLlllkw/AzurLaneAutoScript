@@ -208,6 +208,9 @@ Reward:
     Research:
       - Scheduler
       - Research
+    TechBoxDisassemble:
+      - Scheduler
+      - TechBoxDisassemble
     Dorm:
       - Scheduler
       - Dorm

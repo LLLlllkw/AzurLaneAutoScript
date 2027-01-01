@@ -1308,6 +1308,25 @@
       "Storage": {}
     }
   },
+  "TechBoxDisassemble": {
+    "Scheduler": {
+      "Enable": false,
+      "NextRun": "2020-01-01 00:00:00",
+      "Command": "TechBoxDisassemble",
+      "SuccessInterval": 60,
+      "FailureInterval": 120,
+      "ServerUpdate": "00:00"
+    },
+    "TechBoxDisassemble": {
+      "UseT1": true,
+      "UseT2": true,
+      "UseT3": true,
+      "BatchSize": 100
+    },
+    "Storage": {
+      "Storage": {}
+    }
+  },
   "Dorm": {
     "Scheduler": {
       "Enable": true,

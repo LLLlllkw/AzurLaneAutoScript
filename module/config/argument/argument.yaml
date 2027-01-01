@@ -909,3 +909,12 @@ AzurLaneUncensored:
     display: disabled
 GameManager:
   AutoRestart: true
+
+# ==================== Tech Box Disassemble ====================
+TechBoxDisassemble:
+  UseT1: true
+  UseT2: true
+  UseT3: true
+  BatchSize:
+    value: 100
+    option: [ 10, 20, 50, 100 ]

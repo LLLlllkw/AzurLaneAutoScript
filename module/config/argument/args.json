@@ -7006,6 +7006,75 @@
       }
     }
   },
+  "TechBoxDisassemble": {
+    "Scheduler": {
+      "Enable": {
+        "type": "checkbox",
+        "value": false,
+        "option": [
+          true,
+          false
+        ]
+      },
+      "NextRun": {
+        "type": "datetime",
+        "value": "2020-01-01 00:00:00",
+        "validate": "datetime"
+      },
+      "Command": {
+        "type": "input",
+        "value": "TechBoxDisassemble",
+        "display": "hide"
+      },
+      "SuccessInterval": {
+        "type": "input",
+        "value": 60,
+        "display": "hide"
+      },
+      "FailureInterval": {
+        "type": "input",
+        "value": 120,
+        "display": "hide"
+      },
+      "ServerUpdate": {
+        "type": "input",
+        "value": "00:00",
+        "display": "hide"
+      }
+    },
+    "TechBoxDisassemble": {
+      "UseT1": {
+        "type": "checkbox",
+        "value": true
+      },
+      "UseT2": {
+        "type": "checkbox",
+        "value": true
+      },
+      "UseT3": {
+        "type": "checkbox",
+        "value": true
+      },
+      "BatchSize": {
+        "type": "select",
+        "value": 100,
+        "option": [
+          10,
+          20,
+          50,
+          100
+        ]
+      }
+    },
+    "Storage": {
+      "Storage": {
+        "type": "storage",
+        "value": {},
+        "valuetype": "ignore",
+        "display": "disabled"
+      }
+    }
+  },
   "Dorm": {
     "Scheduler": {
       "Enable": {

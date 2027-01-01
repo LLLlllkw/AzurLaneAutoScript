@@ -138,6 +138,10 @@
       "name": "研究",
       "help": ""
     },
+    "TechBoxDisassemble": {
+      "name": "箱開封・解体",
+      "help": "白/青/紫の科技箱を開け、出た装備を自動で解体する"
+    },
     "Dorm": {
       "name": "寮舎",
       "help": ""
@@ -3005,6 +3009,32 @@
     "AutoRestart": {
       "name": "GameManager.AutoRestart.name",
       "help": "GameManager.AutoRestart.help"
+    }
+  },
+  "TechBoxDisassemble": {
+    "_info": {
+      "name": "箱開封・解体",
+      "help": "倉庫の科技箱を自動で開封し、装備を物資に分解します。"
+    },
+    "UseT1": {
+      "name": "T1 (白) の箱を使う",
+      "help": ""
+    },
+    "UseT2": {
+      "name": "T2 (青) の箱を使う",
+      "help": ""
+    },
+    "UseT3": {
+      "name": "T3 (紫) の箱を使う",
+      "help": ""
+    },
+    "BatchSize": {
+      "name": "一回の開封数",
+      "help": "上限 100",
+      "10": "10",
+      "20": "20",
+      "50": "50",
+      "100": "100"
     }
   },
   "Storage": {

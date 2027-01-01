@@ -205,6 +205,10 @@ class AzurLaneAutoScript:
         from module.guild.guild_reward import RewardGuild
         RewardGuild(config=self.config, device=self.device).run()
 
+    def tech_box_disassemble(self):
+        from module.storage.tech_box_disassemble import TechBoxDisassemble
+        TechBoxDisassemble(config=self.config, device=self.device).run()
+
     def reward(self):
         from module.reward.reward import Reward
         Reward(config=self.config, device=self.device).run()
